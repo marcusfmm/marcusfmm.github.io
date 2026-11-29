@@ -1,0 +1,12 @@
+[
+  {
+    "relation": ["delegate_permission/common.handle_all_urls"],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "app.controller",
+      "sha256_cert_fingerprints": [
+        "4F:65:A5:C4:54:84:54:F9:D9:04:C6:84:6E:C3:82:CA:A7:C9:C4:7E:D6:03:2B:D8:1F:25:F9:4E:16:B3:C2:6F"
+      ]
+    }
+  }
+]
